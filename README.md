@@ -106,7 +106,7 @@ genai-video-pipeline/
 ## Production Stats
 
 - **44 projects shipped**
-- **7,400+ audience** built on AI-generated content
+- **9,400+ audience** built on AI-generated content
 - **80% reduction** in production time vs manual workflow
 - **100+ assets** per project with character consistency
 
